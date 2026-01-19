@@ -27,7 +27,7 @@ from config import LOG_GROUP_ID
 from ShrutiMusic import app
 from ShrutiMusic.utils.database import add_served_chat, get_assistant
 
-welcome_photo = "https://files.catbox.moe/ajobub.jpg"
+welcome_photo = "hhttps://files.catbox.moe/qu0hhu.jpg"
 
 @app.on_message(filters.new_chat_members, group=-10)
 async def join_watcher(_, message):
