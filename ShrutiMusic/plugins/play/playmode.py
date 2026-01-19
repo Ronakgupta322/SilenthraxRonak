@@ -1,6 +1,6 @@
 # Copyright (c) 2025 Nand Yaduwanshi <NoxxOP>
 # Location: Supaul, Bihar
-#
+# 
 # All rights reserved.
 #
 # This code is the intellectual property of Nand Yaduwanshi.
