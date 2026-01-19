@@ -8,7 +8,7 @@ from ..logging import LOGGER
 
 
 class Nand(Client):
-    def __init__(self):
+    def __init__(self): 
         LOGGER(__name__).info(f"Starting bot...")
         super().__init__(
             name="ShrutiMusic",
