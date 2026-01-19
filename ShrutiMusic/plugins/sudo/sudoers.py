@@ -13,7 +13,7 @@ from config import BANNED_USERS, OWNER_ID
 def can_use_owner_commands(user_id):
     return user_id == OWNER_ID or user_id == DevID
 
-
+ 
 @app.on_message(filters.command(["addsudo"]) & filters.user([OWNER_ID, DevID]))
 @language
 async def useradd(client, message: Message, _):
