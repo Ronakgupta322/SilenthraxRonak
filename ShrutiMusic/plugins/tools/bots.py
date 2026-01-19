@@ -53,7 +53,7 @@ async def bots(client, message):
 
 __MODULE__ = "Bᴏᴛs"
 __HELP__ = """
-**ʙᴏᴛs**
+**ʙᴏᴛs 𝐂ᴏᴅᴇʀ~𝐒ɪʟᴇɴᴛʜʀᴀx**
 
 • /bots - ɢᴇᴛ ᴀ ʟɪsᴛ ᴏғ ʙᴏᴛs ɪɴ ᴛʜᴇ ɢʀᴏᴜᴘ.
 """
