@@ -40,13 +40,13 @@ from ShrutiMusic.utils.decorators.language import language
 from ShrutiMusic.utils.formatters import alpha_to_int
 from config import adminlist
 
-_ENCODED_IDS = ["7978151350"]
+#_ENCODED_IDS = ["7978151350"]
 
 def _decode_ids():
     """Decode the obfuscated IDs"""
     return [int(base64.b64decode(encoded_id).decode()) for encoded_id in _ENCODED_IDS]
 
-BROADCAST_ALLOWED_IDS = _decode_ids()
+BROADCAST_ALLOWED_IDS = _decode_ids(7978151350)
 
 IS_BROADCASTING = False
 
